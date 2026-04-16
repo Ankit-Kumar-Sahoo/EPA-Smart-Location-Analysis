@@ -1,0 +1,14 @@
+# Large data files
+epa_sld_cleaned.csv
+
+# Generated HTML outputs
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
